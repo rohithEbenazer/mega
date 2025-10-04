@@ -1,0 +1,7 @@
+{
+    "items":[
+        {"id":1,"checked":false,"item":"playing football"},
+        {"id":2,"checked":false,"item":"playing basketball"},
+        {"id":3,"checked":false,"item":"playing voleyball"}
+    ]
+}
